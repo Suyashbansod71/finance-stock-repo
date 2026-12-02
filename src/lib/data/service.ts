@@ -13,6 +13,7 @@ export interface Result<T> {
 }
 
 export class NotFoundError extends Error {}
+class GeminiFailed extends Error {}
 
 const forceMock = () => process.env.USE_MOCK_DATA === 'true';
 const withTimeout = <T,>(p: Promise<T>, ms = 9000): Promise<T> =>
@@ -68,21 +69,27 @@ export async function getSummary(symbol: string, opts: { ai?: boolean } = {}): P
   const [stats, news] = await Promise.all([optional(getStats(symbol)), optional(getNews(symbol))]);
   const isMock = q.meta.source === 'mock';
 
+  const rules = () => ruleBasedSummary(q.data, stats?.data ?? null, news?.data ?? []);
   const build = async (): Promise<Omit<StockSummary, 'meta'>> => {
-    const rules = ruleBasedSummary(q.data, stats?.data ?? null, news?.data ?? []);
-    if (!ai) return rules;
+    if (!ai) return rules();
     const g = await geminiSummary(q.data, stats?.data ?? null, news?.data ?? []);
-    return g ? { ...g, generatedBy: 'gemini' } : rules;
+    if (!g) throw new GeminiFailed();
+    return { ...g, generatedBy: 'gemini' };
   };
 
   if (isMock) {
     const m = loadMock(symbol)?.summary;
-    return { data: { ...(m ?? (await build())), meta: nowMeta('mock') }, meta: nowMeta('mock') };
+    return { data: { ...(m ?? rules()), meta: nowMeta('mock') }, meta: nowMeta('mock') };
   }
-  const r = await getOrSet(`summary:${ai ? 'ai' : 'rules'}:${symbol}`, TTL.summary, async () => {
-    const s = await build();
-    return s;
-  });
+  // A failed Gemini call is not cached, so the next request retries it (a stale AI summary is reused if present).
+  let r;
+  try {
+    r = await getOrSet(`summary:${ai ? 'ai' : 'rules'}:${symbol}`, TTL.summary, build);
+  } catch (e) {
+    if (!(e instanceof GeminiFailed)) throw e;
+    const fetchedAt = new Date().toISOString();
+    r = { value: rules(), source: 'live' as const, fetchedAt };
+  }
   const meta: Meta = { source: r.source, fetchedAt: r.fetchedAt };
   return { data: { ...r.value, meta }, meta };
 }
