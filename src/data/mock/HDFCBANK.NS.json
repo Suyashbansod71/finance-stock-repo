@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "HDFCBANK.NS",
+    "name": "HDFC Bank Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 1710.2,
+    "changePct": -0.3,
+    "marketCapInr": 13000000000000,
+    "peRatio": 19.4,
+    "week52High": 1880,
+    "week52Low": 1363,
+    "sector": "Financial Services",
+    "industry": "Banks - Regional"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 9.8,
+    "annualDriftLog": 0.09,
+    "annualVolatility": 0.21,
+    "maxDrawdown": -0.24,
+    "lastClose": 1710.2,
+    "vs200dma": 0.017156673114119936
+  },
+  "news": [
+    {
+      "title": "HDFC Bank: latest update on loan growth",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for HDFCBANK after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like HDFCBANK",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "HDFC Bank is one of India's largest private banks. Recent sample news is mostly about loan growth. The share price is in the upper part of its yearly range.",
+    "bullCase": [
+      "A big and growing customer base",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Loan growth can slow when interest rates rise",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "neutral",
+    "sentimentScore": 0.05,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

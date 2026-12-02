@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "RELIANCE.NS",
+    "name": "Reliance Industries Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 2950.4,
+    "changePct": 1.2,
+    "marketCapInr": 19960000000000,
+    "peRatio": 27.5,
+    "week52High": 3217.6,
+    "week52Low": 2220.3,
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 14.2,
+    "annualDriftLog": 0.13,
+    "annualVolatility": 0.24,
+    "maxDrawdown": -0.31,
+    "lastClose": 2950.4,
+    "vs200dma": 0.0232076606838464
+  },
+  "news": [
+    {
+      "title": "Reliance Industries: latest update on retail expansion",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for RELIANCE after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like RELIANCE",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "Reliance runs oil, telecom (Jio) and retail businesses. Recent sample news is mostly about retail expansion. The share price is in the upper part of its yearly range.",
+    "bullCase": [
+      "Retail and telecom keep adding customers",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Oil prices can swing profits",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.2,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

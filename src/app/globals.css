@@ -1,26 +1,92 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --gain: #15803d;
+  --gain-bg: #dcfce7;
+  --loss: #b91c1c;
+  --loss-bg: #fee2e2;
+  --surface: #ffffff;
+  --muted: #475569;
+  --grid: #e2e8f0;
+  --chart-ref: #334155;
+  --flash-up: #bbf7d0;
+  --flash-down: #fecaca;
+  --c1: #4f46e5; --c2: #ea580c; --c3: #0d9488; --c4: #db2777;
 }
+
+/* ---- Dark mode: remap the palette instead of editing every component ---- */
+html.dark {
+  color-scheme: dark;
+  --background: #0b0f1a;
+  --foreground: #eef1f7;
+  --gain: #4ade80; --gain-bg: rgba(34, 197, 94, 0.18);
+  --loss: #f87171; --loss-bg: rgba(248, 113, 113, 0.18);
+  --surface: #151b2b;
+  --muted: #a3adc2;
+  --grid: #263047;
+  --chart-ref: #cbd5e1;
+  --flash-up: rgba(34, 197, 94, 0.35);
+  --flash-down: rgba(248, 113, 113, 0.35);
+  --c1: #818cf8; --c2: #fb923c; --c3: #2dd4bf; --c4: #f472b6;
+
+  --color-slate-50: #1a2133;  --color-slate-100: #0e1320; --color-slate-200: #263047;
+  --color-slate-300: #3a4560; --color-slate-400: #64708a; --color-slate-500: #8a94ab;
+  --color-slate-600: #a3adc2; --color-slate-700: #c3cada; --color-slate-800: #dbe0ea; --color-slate-900: #f1f4f9;
+
+  --color-indigo-50: #1b1f3d;  --color-indigo-100: #252a55; --color-indigo-300: #5a63c8;
+  --color-indigo-600: #6366f1; --color-indigo-800: #a5b4fc; --color-indigo-900: #c7d2fe;
+
+  --color-amber-50: #2a2112;  --color-amber-100: #3a2d12; --color-amber-300: #7a5a14;
+  --color-amber-600: #f59e0b; --color-amber-700: #fbbf24; --color-amber-900: #fcd34d; --color-amber-950: #fde68a;
+
+  --color-green-50: #0f2a1b;  --color-green-200: #1f5a37; --color-green-700: #4ade80;
+  --color-red-50: #2a1416;    --color-red-200: #5b2326;   --color-red-700: #f87171; --color-red-900: #fecaca;
+  --color-orange-100: #3a2210; --color-orange-600: #fb923c; --color-orange-700: #fdba74; --color-orange-900: #fed7aa;
+}
+html.dark .bg-white { background-color: var(--surface); }
+html.dark .bg-white\/95 { background-color: color-mix(in srgb, var(--surface) 92%, transparent); }
+html.dark .border-white { border-color: var(--surface); }
+html.dark .shadow, html.dark .shadow-sm, html.dark .shadow-lg { --tw-shadow-color: rgba(0, 0, 0, 0.5); }
+input { color: inherit; }
+body { transition: background-color 0.2s ease, color 0.2s ease; }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html { -webkit-text-size-adjust: 100%; }
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
 }
+button, a, input, select { touch-action: manipulation; }
+:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Live ticker */
+.marquee-wrap { overflow: hidden; }
+.marquee { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee-wrap:hover .marquee, .marquee-wrap:active .marquee { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { animation: none; }
+  .marquee-wrap { overflow-x: auto; }
+}
+@keyframes flashUp { from { background-color: var(--flash-up); } to { background-color: transparent; } }
+@keyframes flashDown { from { background-color: var(--flash-down); } to { background-color: transparent; } }
+.flash-up { animation: flashUp 1.4s ease-out; }
+.flash-down { animation: flashDown 1.4s ease-out; }
+@keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.pop { animation: pop 0.25s ease-out; }
+.press { transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease; }
+.press:active { transform: scale(0.97); }
+@keyframes pulseDot { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+.live-dot { animation: pulseDot 1.6s ease-in-out infinite; }

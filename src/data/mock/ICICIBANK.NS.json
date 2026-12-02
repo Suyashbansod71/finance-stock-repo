@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "ICICIBANK.NS",
+    "name": "ICICI Bank Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 1320.6,
+    "changePct": 0.6,
+    "marketCapInr": 9300000000000,
+    "peRatio": 18.2,
+    "week52High": 1362,
+    "week52Low": 1050,
+    "sector": "Financial Services",
+    "industry": "Banks - Regional"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 17.5,
+    "annualDriftLog": 0.16,
+    "annualVolatility": 0.22,
+    "maxDrawdown": -0.22,
+    "lastClose": 1320.6,
+    "vs200dma": 0.0367307692307692
+  },
+  "news": [
+    {
+      "title": "ICICI Bank: latest update on deposit growth",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for ICICIBANK after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like ICICIBANK",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "ICICI Bank is a large private bank with a wide branch network. Recent sample news is mostly about deposit growth. The share price is in the upper part of its yearly range.",
+    "bullCase": [
+      "Strong growth in loans and deposits",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Bad loans can rise in a slow economy",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.2,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

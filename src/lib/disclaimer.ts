@@ -1,0 +1,2 @@
+export const RISK_DISCLAIMER =
+  'This is a learning tool, not investment advice. We are not registered with SEBI as an investment adviser or research analyst. The numbers shown are hypothetical practice scenarios built from past prices and online news. Past performance does not guarantee future results. Stock prices can fall, and you can lose some or all of your money. Please speak to a SEBI-registered adviser before investing real money.';

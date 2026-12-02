@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "SBIN.NS",
+    "name": "State Bank of India",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 815.9,
+    "changePct": 0.9,
+    "marketCapInr": 7280000000000,
+    "peRatio": 10.1,
+    "week52High": 912,
+    "week52Low": 600,
+    "sector": "Financial Services",
+    "industry": "Banks - Regional"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 19.3,
+    "annualDriftLog": 0.17,
+    "annualVolatility": 0.27,
+    "maxDrawdown": -0.3,
+    "lastClose": 815.9,
+    "vs200dma": 0.019198717948717938
+  },
+  "news": [
+    {
+      "title": "State Bank of India: latest update on profit numbers",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for SBIN after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like SBIN",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "SBI is India's biggest bank, owned mostly by the government. Recent sample news is mostly about profit numbers. The share price is in the upper part of its yearly range.",
+    "bullCase": [
+      "Reach across India helps it gather deposits",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Government-linked decisions can affect profits",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.2,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

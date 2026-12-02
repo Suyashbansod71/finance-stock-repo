@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "BHARTIARTL.NS",
+    "name": "Bharti Airtel Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 1610.4,
+    "changePct": 1.4,
+    "marketCapInr": 9600000000000,
+    "peRatio": 34.5,
+    "week52High": 1779,
+    "week52Low": 1100,
+    "sector": "Communication Services",
+    "industry": "Telecom Services"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 24.3,
+    "annualDriftLog": 0.21,
+    "annualVolatility": 0.25,
+    "maxDrawdown": -0.28,
+    "lastClose": 1610.4,
+    "vs200dma": 0.02516936671575848
+  },
+  "news": [
+    {
+      "title": "Bharti Airtel: latest update on subscriber growth",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for BHARTIARTL after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like BHARTIARTL",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "Airtel is one of India's biggest mobile and broadband companies. Recent sample news is mostly about subscriber growth. The share price is in the upper part of its yearly range.",
+    "bullCase": [
+      "Customers are slowly paying more per month",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Heavy spending on networks can reduce cash",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "positive",
+    "sentimentScore": 0.2,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

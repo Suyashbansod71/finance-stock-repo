@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "ITC.NS",
+    "name": "ITC Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 430.15,
+    "changePct": 0.2,
+    "marketCapInr": 5380000000000,
+    "peRatio": 26.8,
+    "week52High": 500,
+    "week52Low": 399,
+    "sector": "Consumer Defensive",
+    "industry": "Tobacco"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 15.6,
+    "annualDriftLog": 0.14,
+    "annualVolatility": 0.19,
+    "maxDrawdown": -0.2,
+    "lastClose": 430.15,
+    "vs200dma": -0.019158415841584182
+  },
+  "news": [
+    {
+      "title": "ITC: latest update on FMCG growth",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for ITC after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like ITC",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "ITC sells cigarettes, packaged foods and hotels. Recent sample news is mostly about FMCG growth. The share price is in the lower part of its yearly range.",
+    "bullCase": [
+      "Everyday products keep selling in most years",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Tax changes on cigarettes can hit earnings",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "neutral",
+    "sentimentScore": 0.05,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

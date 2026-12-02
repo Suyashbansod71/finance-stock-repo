@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "WIPRO.NS",
+    "name": "Wipro Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 265.3,
+    "changePct": -0.5,
+    "marketCapInr": 2770000000000,
+    "peRatio": 21.3,
+    "week52High": 320,
+    "week52Low": 205,
+    "sector": "Technology",
+    "industry": "Information Technology Services"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 6.2,
+    "annualDriftLog": 0.06,
+    "annualVolatility": 0.25,
+    "maxDrawdown": -0.31,
+    "lastClose": 265.3,
+    "vs200dma": 0.002434782608695663
+  },
+  "news": [
+    {
+      "title": "Wipro: latest update on deal announcements",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for WIPRO after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like WIPRO",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "Wipro offers IT services and consulting. Recent sample news is mostly about deal announcements. The share price is near the middle of its yearly range.",
+    "bullCase": [
+      "Cost savings projects can lift profits",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Growth has lagged bigger rivals",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "neutral",
+    "sentimentScore": 0.05,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

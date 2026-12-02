@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "TATAMOTORS.NS",
+    "name": "Tata Motors Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 720.3,
+    "changePct": -1.1,
+    "marketCapInr": 2650000000000,
+    "peRatio": null,
+    "week52High": 1179,
+    "week52Low": 640,
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 22.1,
+    "annualDriftLog": 0.19,
+    "annualVolatility": 0.34,
+    "maxDrawdown": -0.38,
+    "lastClose": 720.3,
+    "vs200dma": -0.03510204081632654
+  },
+  "news": [
+    {
+      "title": "Tata Motors: latest update on vehicle sales",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for TATAMOTORS after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like TATAMOTORS",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "Tata Motors makes cars, trucks and Jaguar Land Rover vehicles. Recent sample news is mostly about vehicle sales. The share price is in the lower part of its yearly range.",
+    "bullCase": [
+      "New electric vehicle launches",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Car demand and chip supply can swing sharply",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "cautious",
+    "sentimentScore": -0.2,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}

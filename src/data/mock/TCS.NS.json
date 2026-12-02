@@ -1,0 +1,69 @@
+{
+  "quote": {
+    "symbol": "TCS.NS",
+    "name": "Tata Consultancy Services Limited",
+    "exchange": "NSE",
+    "currency": "INR",
+    "price": 4120.5,
+    "changePct": 0.4,
+    "marketCapInr": 14900000000000,
+    "peRatio": 30.1,
+    "week52High": 4585,
+    "week52Low": 3311,
+    "sector": "Technology",
+    "industry": "Information Technology Services"
+  },
+  "stats": {
+    "years": 5,
+    "cagrPct": 13.1,
+    "annualDriftLog": 0.12,
+    "annualVolatility": 0.2,
+    "maxDrawdown": -0.26,
+    "lastClose": 4120.5,
+    "vs200dma": 0.013540031397174258
+  },
+  "news": [
+    {
+      "title": "Tata Consultancy Services: latest update on new deal wins",
+      "link": "https://news.google.com/",
+      "source": "Sample Business Daily",
+      "publishedAt": "2026-11-28T08:30:00+05:30"
+    },
+    {
+      "title": "Analysts discuss outlook for TCS after recent quarter",
+      "link": "https://news.google.com/",
+      "source": "Sample Market Watch",
+      "publishedAt": "2026-11-26T17:10:00+05:30"
+    },
+    {
+      "title": "Sensex, Nifty move as investors track large-cap stocks like TCS",
+      "link": "https://news.google.com/",
+      "source": "Sample Finance Times",
+      "publishedAt": "2026-11-25T11:00:00+05:30"
+    }
+  ],
+  "summary": {
+    "whatsHappening": "TCS builds software and IT services for big companies worldwide. Recent sample news is mostly about new deal wins. The share price is near the middle of its yearly range.",
+    "bullCase": [
+      "Steady demand for technology services",
+      "Has a long record as a large, well-known company"
+    ],
+    "bearCase": [
+      "Global slowdowns can delay client spending",
+      "Share prices can fall in a weak market, even for good companies"
+    ],
+    "sentiment": "neutral",
+    "sentimentScore": 0.05,
+    "jargonBuster": [
+      {
+        "term": "Market cap",
+        "meaning": "The total price of all the company's shares together."
+      },
+      {
+        "term": "P/E ratio",
+        "meaning": "How many rupees you pay for each ₹1 of yearly profit. Higher can mean pricier."
+      }
+    ],
+    "generatedBy": "rules"
+  }
+}
